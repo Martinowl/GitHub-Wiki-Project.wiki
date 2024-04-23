@@ -9,13 +9,13 @@ ver
 ```
 
 2. Ако искате да получите номера на версията на операционната система чрез Windows PowerShell, въведете:
-PowerShell
+
 ```sh
 $PSVersionTable.BuildVersion
 ```
 
 3. Ако искате да получите номера на версията на операционната система чрез PowerShell 7.xx, въведете:
-PowerShell
+
 ```sh
 $PSVersionTable.OS
 ```
