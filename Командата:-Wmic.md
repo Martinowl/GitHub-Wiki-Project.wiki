@@ -1,6 +1,4 @@
-> ## Описание: Отнася се за: Windows Vista, Windows Server 2008, Windows 7, Windows Server 2008 R2, Windows Server 2012, Windows 8
-
-Показва WMI информация в интерактивна командна обвивка.
+> ## Описание: Отнася се за: Windows Vista, Windows Server 2008, Windows 7, Windows Server 2008 R2, Windows Server 2012, Windows 8 Показва WMI информация в интерактивна командна обвивка.
 
 ### Примери
 1. За да покажете текущите стойности на всички глобални превключватели, въведете:
