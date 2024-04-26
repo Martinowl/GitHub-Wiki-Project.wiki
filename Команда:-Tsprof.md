@@ -1,7 +1,22 @@
-Applies To: Windows Server 2008, Windows Server 2008 R2, Windows Server 2012, Windows 8
+# Tsprof
+> ## Отнася се за: Windows Server 2008, Windows Server 2008 R2, Windows Server 2012, Windows 8 Копира информацията за потребителската конфигурация на услугите за отдалечен работен плот от един потребител на друг.
+Информацията за потребителската конфигурация на услугите за отдалечен работен плот се показва в разширенията на услугите за отдалечен работен плот за локални потребители и групи и потребители и компютри на Active Directory. Tsprof може също да зададе пътя на профила за потребител.
 
-Copies the Remote Desktop Services user configuration information from one user to another.
+### Примери
+1. За да получите номера на версията на операционната система от командната обвивка (cmd.exe), въведете:
 
-The Remote Desktop Services user configuration information is displayed in the Remote Desktop Services extensions to Local Users and Groups and Active Directory Users and Computers.
+```sh
+ver
+```
 
-Tsprof can also set the profile path for a user.
+2. Ако искате да получите номера на версията на операционната система чрез Windows PowerShell, въведете:
+
+```sh
+$PSVersionTable.BuildVersion
+```
+
+3. Ако искате да получите номера на версията на операционната система чрез PowerShell 7.xx, въведете:
+
+```sh
+$PSVersionTable.OS
+```
