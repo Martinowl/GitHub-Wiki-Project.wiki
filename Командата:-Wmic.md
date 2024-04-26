@@ -1,3 +1,4 @@
+# Wmic
 > ## Описание: Отнася се за: Windows Vista, Windows Server 2008, Windows 7, Windows Server 2008 R2, Windows Server 2012, Windows 8 Показва WMI информация в интерактивна командна обвивка.
 
 ### Примери
