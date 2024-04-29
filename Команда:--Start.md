@@ -1,4 +1,4 @@
-#  Waitfor
+#  Start
 > ## Отнася се за: Windows Server 2003, Windows Vista, Windows Server 2008, Windows Server 2003 с SP2, Windows Server 2003 R2, Windows Server 2008 R2, Windows Server 2000, Windows Server 2012, Windows Server 2003 с SP1, Windows 8 Стартира отделен прозорец на командния ред за изпълнение на определена програма или команда.
 
 ### Примери
