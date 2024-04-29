@@ -1,1 +1,4 @@
-Welcome to the GitHub-Wiki-Project wiki!
+# ЮГОЗАПАДЕН УНИВЕРСИТЕТ "НЕОФИТ РИЛСКИ" - БЛАГОЕВГРАД
+## КУРСОВ ПРОЕКТ ПО CMS: GITHUB WIKI 
+### ИЗГОТВИЛ СТУДЕНТ: МАРТИН ТЕРЗИЙСКИ, ФАКУЛТЕТЕН НОМЕР: 21251421005
+![](https://swu.bg/images/slider/1.jpg)
