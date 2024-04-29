@@ -1,4 +1,4 @@
-# Timeout
+# Net user
 > ## Отнася се за: Windows Server 2003, Windows Vista, Windows Server 2008, Windows Server 2003 R2, Windows Server 2000, Windows Server 2012, Windows Server 2003 с SP1, Windows 8 Добавя или променя потребителски акаунти или показва информация за потребителски акаунт.
 
 ### Примери
