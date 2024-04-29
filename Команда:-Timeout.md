@@ -2,10 +2,10 @@
 > ## Отнася се за: Windows Server 2003, Windows Vista, Windows XP, Windows Server 2008, Windows 7, Windows Server 2003 R2, Windows Server 2008 R2, Windows Server 2000, Windows Server 2012, Windows 8 Поставя на пауза командния процесор за определения брой секунди.
 
 ### Примери
-1. Синтаксис
+1. За да поставите на пауза командния процесор за десет секунди, въведете:
 
 ```sh
-timeout/t <TimeoutInSeconds> [/nobreak]
+timeout /t 10
 ```
 
 2. За да поставите на пауза командния процесор за десет секунди, въведете:
